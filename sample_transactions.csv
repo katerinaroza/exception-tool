@@ -1,0 +1,6 @@
+Record ID,Entity,Reviewer,Amount,Flag_Supplier,Flag_Amount,Flag_MissingInfo,PDF_Link
+1001,Vendor A,John,1000,False,False,False,https://example.com/invoice_1001.pdf
+1002,Vendor B,Anna,2500,True,False,False,https://example.com/invoice_1002.pdf
+1003,Vendor C,John,3000,False,True,False,https://example.com/invoice_1003.pdf
+1004,Vendor A,Lisa,800,True,False,True,https://example.com/invoice_1004.pdf
+1005,Vendor D,Anna,1200,False,True,False,https://example.com/invoice_1005.pdf
